@@ -1,0 +1,1 @@
+https://udomain.dl.sourceforge.net/project/opengapps/arm/20211117/open_gapps-arm-10.0-pico-20211117.zip
