@@ -1,1 +1,1 @@
-https://udomain.dl.sourceforge.net/project/opengapps/arm/20211117/open_gapps-arm-10.0-pico-20211117.zip
+https://cdn.down-apk.com/com.nordcurrent.flyingfever/%E9%A3%9E%E6%9C%BA%E5%A4%A7%E5%8E%A8_4.0.2_apkcombo.com.apk?ecp=Y29tLm5vcmRjdXJyZW50LmZseWluZ2ZldmVyLzQuMC4yLzcyNy5jNTRhOGZmZGEzYTY2NzQ3OGNjN2ZhZGJjMWQzYWEwZDAxYTM1N2IwLmFwaw==&iat=1641012720&sig=173aa0cbd819e41ebfae29a1da94bb5f&size=158634620&from=cf&version=latest
