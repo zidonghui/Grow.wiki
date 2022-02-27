@@ -1,1 +1,1 @@
-https://deac-ams.dl.sourceforge.net/project/nusantaraproject/sagit/Nusantara_LTS-10-sagit-31082021-OFFICIAL-1429.zip
+https://bitbucket.org/jonascardoso/toolchain_aarch64_travis/get/517026371d60.zip
