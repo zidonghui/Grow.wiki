@@ -1,1 +1,1 @@
-https://bitbucket.org/jonascardoso/toolchain_aarch64_travis/get/517026371d60.zip
+https://github.com/sbingner/llvm-project/releases/latest/download/linux-ios-arm64e-clang-toolchain.tar.lzma
