@@ -1,1 +1,1 @@
-https://github.com/sbingner/llvm-project/releases/latest/download/linux-ios-arm64e-clang-toolchain.tar.lzma
+https://github.com/theos/sdks/archive/master.zip
