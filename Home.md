@@ -1,1 +1,1 @@
-https://github.com/theos/sdks/archive/master.zip
+https://mirrors.c0urier.net/android/teamhorizon/O/Official/sagit/XenonHD-180826-Official-sagit.zip
