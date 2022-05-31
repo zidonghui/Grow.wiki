@@ -1,1 +1,1 @@
-https://mirrors.c0urier.net/android/teamhorizon/O/Official/sagit/XenonHD-180826-Official-sagit.zip
+https://proxy.golang.org/google.golang.org/grpc/@v/v1.46.2.zip
