@@ -1,1 +1,1 @@
-https://proxy.golang.org/google.golang.org/grpc/@v/v1.46.2.zip
+https://download.havoc-os.com/sagit/Havoc-OS-v4.16-20220423-sagit-Official-GApps.zip
