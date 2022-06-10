@@ -1,1 +1,1 @@
-https://udomain.dl.sourceforge.net/project/andyyan-gsi/lineage-19.x/lineage-19.1-20220510-UNOFFICIAL-arm64_bgS-vndklite.img.xz
+https://dl.twrp.me/x2/twrp-3.6.1_9-0-x2.img
