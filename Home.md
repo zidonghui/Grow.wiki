@@ -1,1 +1,0 @@
-https://download.havoc-os.com/sagit/Havoc-OS-v4.16-20220423-sagit-Official-GApps.zip
