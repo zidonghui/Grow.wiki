@@ -1,1 +1,1 @@
-https://dl.twrp.me/x2/twrp-3.6.1_9-0-x2.img
+https://eu.dl.twrp.me/x2/twrp-3.6.1_9-0-x2.img
