@@ -1,1 +1,1 @@
-https://telkomuniversity.dl.sourceforge.net/project/andyyan-gsi/lineage-19.x/lineage-19.1-20220510-UNOFFICIAL-a64_bgS-vndklite.img.xz
+https://jaist.dl.sourceforge.net/project/andyyan-gsi/lineage-19.x/lineage-19.1-20220510-UNOFFICIAL-a64_bgS-vndklite.img.xz
