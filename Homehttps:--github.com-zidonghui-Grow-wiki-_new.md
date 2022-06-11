@@ -1,1 +1,1 @@
-https://eu.dl.twrp.me/x2/twrp-3.6.1_9-0-x2.img
+https://udomain.dl.sourceforge.net/project/gsi-projects/v413/crDroid-8.5/crDroid-8.5-a64_bgN-vndklite-Unofficial.img.xz
