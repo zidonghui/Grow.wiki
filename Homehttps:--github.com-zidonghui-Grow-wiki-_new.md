@@ -1,1 +1,1 @@
-https://udomain.dl.sourceforge.net/project/gsi-projects/v413/crDroid-8.5/crDroid-8.5-a64_bgN-vndklite-Unofficial.img.xz
+https://telkomuniversity.dl.sourceforge.net/project/andyyan-gsi/lineage-19.x/lineage-19.1-20220510-UNOFFICIAL-a64_bgS-vndklite.img.xz
