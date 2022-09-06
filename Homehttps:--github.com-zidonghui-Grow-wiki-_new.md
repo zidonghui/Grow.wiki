@@ -1,1 +1,1 @@
-https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_Aml_bullseye_server_07.13.0049/Armbian_22.08.0_Aml_s905x3_bullseye_5.15.54_server_2022.07.12.img.gz
+https://www.pling.com/p/1864363/https%3A%2F%2Fgithub.com%2FBiTGApps%2FBiTGApps-Release%2Freleases%2Fdownload%2Fv1.1%2FBiTGApps-arm64-11.0.0-v1.1_signed.zip
