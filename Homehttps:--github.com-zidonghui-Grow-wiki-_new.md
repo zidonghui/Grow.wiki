@@ -1,1 +1,1 @@
-https://download.sqlitebrowser.org/DB.Browser.for.SQLite-3.12.2-win64.msi
+https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2023.06/Armbian_23.08.0_amlogic_s905d_jammy_6.1.33_server_2023.06.12.img.gz
