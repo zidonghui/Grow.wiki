@@ -1,1 +1,1 @@
-https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_jammy_save_2023.06/Armbian_23.08.0_amlogic_s905d_jammy_6.1.33_server_2023.06.12.img.gz
+https://github.com/ophub/amlogic-s9xxx-openwrt/releases/download/OpenWrt_official_save_2024.05/openwrt_official_amlogic_s905d_k6.6.28_2024.05.07.img.gz
