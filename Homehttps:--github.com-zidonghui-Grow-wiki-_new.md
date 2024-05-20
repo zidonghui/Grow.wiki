@@ -1,1 +1,1 @@
-https://github.com/ophub/amlogic-s9xxx-openwrt/releases/download/OpenWrt_official_save_2024.05/openwrt_official_amlogic_s905d_k6.6.28_2024.05.07.img.gz
+https://raw.githubusercontent.com/AUK9527/Are-u-ok/main/x86/all/SSR-Plus_188-3_x86_64_all_sdk_22.03.6.run
